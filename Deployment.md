@@ -8,16 +8,16 @@ Deploy code
 
 ```
 
-Intall new packages
+Install new packages
 ```sh
-: > R
-: >  install.packages(“package name”)
+: R
+: install.packages(“package name”)
 ```
 
 Check logs:
 ```sh
-> cd /var/log/shiny-server
-> vim YOUR LOG FILE
+cd /var/log/shiny-server
+vim YOUR LOG FILE
 ```
 
 
