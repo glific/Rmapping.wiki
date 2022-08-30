@@ -9,9 +9,9 @@ Deploy code
 ```
 
 Install new packages
-```sh
-: R
-: install.packages(“package name”)
+```R
+ R
+ install.packages(“package name”)
 ```
 
 Check logs:
